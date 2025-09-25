@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+    <title>Urban Roast — Specialty Coffee Bar</title>
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+  <div class="site-header__container">
+    <div class="brand" aria-label="Urban Roast">URBAN ROAST</div>
+
+<button class="nav-toggle" type="button"
+        aria-controls="primary-nav" aria-expanded="false"
+        aria-label="Open menu" data-nav-toggle>
+  <span class="burger" aria-hidden="true">
+    <span class="burger__line"></span>
+    <span class="burger__line"></span>
+    <span class="burger__line"></span>
+  </span>
+</button>
+
+
+<nav class="nav" id="primary-nav" data-nav aria-label="Primary">
+  <a href="#menu" class="nav__link">MENU</a>
+  <a href="#roastery" class="nav__link">ROASTERY</a>
+  <a href="#contact" class="nav__link">CONTACT</a>
+</nav>
+
+  </div>
+</header>
+
+<div class="nav-overlay" data-nav-overlay hidden></div>
+
+
+
+    <section class="hero" id="menu" aria-label="Hero">
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Crafted Coffee <br />
+            For City Life
+          </h1>
+
+          <p class="hero__subtitle">
+            Small-batch roasting, seasonal beans and baristas who care.
+            <br />Espresso, filter & signature drinks all day.
+          </p>
+
+          <ul class="hero__list" aria-label="Key highlights">
+            <li class="hero__item">
+              <span class="hero__icon" aria-hidden="true">✓</span>
+              Single-origin beans, fresh weekly
+            </li>
+            <li class="hero__item">
+              <span class="hero__icon" aria-hidden="true">✓</span>
+              Alternative milks at no extra cost
+            </li>
+            <li class="hero__item">
+              <span class="hero__icon" aria-hidden="true">✓</span>
+              Pastries from local bakeries
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn--primary">RESERVE A TASTING</a>
+        </div>
+
+        <div class="hero__image-wrap">
+          <img
+            src="images/hero-coffee-bar.jpg"
+            alt="Modern coffee bar with a La Marzocco espresso machine"
+            class="hero__image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <div class="spacer"></div>
+
+    <section class="perks" id="roastery" aria-label="Roastery perks">
+      <div class="perks__container">
+        <div class="perks__img-wrap">
+          <img
+            src="images/perks-beans.jpg"
+            alt="Freshly roasted coffee beans in a cooling tray"
+            class="perks__img"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="perks__content">
+          <div class="perks__item">
+            <img src="icons/check.svg" class="perks__icon" alt="" aria-hidden="true" />
+            Light to medium roasts highlighting terroir and sweetness.
+          </div>
+
+          <div class="perks__item">
+            <img src="icons/check.svg" class="perks__icon" alt="" aria-hidden="true" />
+            Transparent sourcing & direct-trade relationships.
+          </div>
+
+          <div class="perks__item">
+            <img src="icons/check.svg" class="perks__icon" alt="" aria-hidden="true" />
+            Brew guides for V60, AeroPress and French press.
+          </div>
+
+          <div class="perks__item">
+            <img src="icons/check.svg" class="perks__icon" alt="" aria-hidden="true" />
+            Free public cupping sessions every Friday at 18:00.
+          </div>
+
+          <a href="#contact" class="btn btn--primary perks__cta">
+            RESERVE A TASTING
+          </a>
+        </div>
+
+        <div class="perks__img-wrap">
+          <img
+            src="images/perks-latte-art.jpg"
+            alt="Latte art in a ceramic cup"
+            class="perks__img"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <div class="spacer"></div>
+
+    <section class="cta" id="contact" aria-label="Contact">
+      <div class="cta__container">
+        <div class="cta__card">
+          <div class="cta__inner">
+            <div class="cta__form-pane">
+              <h2 class="cta__title">
+                Ready to taste <br />our latest roast?
+              </h2>
+
+              <form class="form" action="#" method="post">
+                <input
+                  type="text"
+                  name="name"
+                  class="field"
+                  placeholder="Name"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  class="field"
+                  placeholder="E-mail"
+                  required
+                />
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="privacy"
+                    class="checkbox-input"
+                    required
+                  />
+                  I accept the Privacy Policy
+                </label>
+                <button type="submit" class="btn btn--dark form__btn">
+                  SUBMIT
+                </button>
+              </form>
+            </div>
+
+            <div class="cta__image-pane">
+              <img
+                src="images/contact-barista.jpg"
+                alt="Barista pouring latte art at the counter"
+                class="cta__image"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <nav class="site-footer__nav" aria-label="Footer">
+          <a href="#menu" class="site-footer__link">MENU</a>
+          <a href="#roastery" class="site-footer__link">ROASTERY</a>
+          <a href="#contact" class="site-footer__link">CONTACT</a>
+        </nav>
+      </div>
+
+      <div class="site-footer__bottom">
+        <div class="site-footer__left">
+          <div class="site-footer__brand">URBAN ROAST</div>
+        </div>
+
+        <div class="site-footer__socials">
+          <a href="#" class="site-footer__social" aria-label="Instagram">
+            <img src="icons/instagram.svg" alt="" aria-hidden="true" />
+          </a>
+          <a href="#" class="site-footer__social" aria-label="TikTok">
+            <img src="icons/tiktok.svg" alt="" aria-hidden="true" />
+          </a>
+          <a href="#" class="site-footer__social" aria-label="LinkedIn">
+            <img src="icons/linkedin.svg" alt="" aria-hidden="true" />
+          </a>
+          <a href="#" class="site-footer__social" aria-label="Facebook">
+            <img src="icons/facebook.svg" alt="" aria-hidden="true" />
+          </a>
+          <a href="#" class="site-footer__social" aria-label="Telegram">
+            <img src="icons/telegram.svg" alt="" aria-hidden="true" />
+          </a>
+          <a href="#" class="site-footer__social" aria-label="YouTube">
+            <img src="icons/youtube.svg" alt="" aria-hidden="true" />
+          </a>
+        </div>
+
+        <div class="site-footer__right">
+          <a href="#contact" class="btn btn--small">RESERVE</a>
+        </div>
+      </div>
+
+      <div class="site-footer__legal">
+        <span class="site-footer__copy">© 2024 Urban Roast.</span>
+        <a href="#" class="site-footer__policy">Privacy Policy</a>
+        <a href="#" class="site-footer__terms">Terms of Use</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
